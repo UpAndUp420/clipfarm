@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipFarm</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
+  h1 { margin-bottom: 4px; }
+  .sub { color: #59636e; margin-top: 0; }
+  a { color: #0969da; }
+  footer { margin-top: 48px; font-size: 14px; color: #59636e; }
+</style>
+</head>
+<body>
+  <h1>ClipFarm</h1>
+  <p class="sub">A personal tool for publishing short video clips to my own YouTube channels.</p>
+
+  <p>ClipFarm is a private desktop application that runs on its owner's own computer. It turns long videos
+  into short vertical clips with captions and uploads them as YouTube Shorts to channels that the owner
+  manages, such as fan clip channels created for creator clipping campaigns.</p>
+
+  <h2>How it uses Google and YouTube</h2>
+  <p>ClipFarm signs in with Google only so it can upload videos to the owner's YouTube channels and read
+  basic information about those channels (for example, the channel name and the status of uploaded videos).
+  It requests these YouTube Data API permissions:</p>
+  <ul>
+    <li><code>youtube.upload</code>: upload videos to the signed-in channel</li>
+    <li><code>youtube.readonly</code>: read the signed-in channel's name and its uploaded videos</li>
+  </ul>
+  <p>ClipFarm is not offered to the public and is used only by its owner.</p>
+
+  <p><a href="privacy.html">Privacy Policy</a></p>
+
+  <footer>ClipFarm uses YouTube API Services. See the
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</footer>
+</body>
+</html>
